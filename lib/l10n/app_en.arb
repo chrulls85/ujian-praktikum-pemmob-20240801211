@@ -1,0 +1,21 @@
+{
+  "@@locale": "en",
+  "appTitle": "Personal Expense Tracker",
+  "addExpense": "Add Expense",
+  "delete": "Delete",
+  "totalExpense": "Total Expense",
+  "expenseName": "Expense Name",
+  "amount": "Amount",
+  "location": "Location",
+  "darkMode": "Dark Mode",
+  "enterExpenseName": "Enter expense name",
+  "enterAmount": "Enter amount (Rp)",
+  "getLocation": "Get Location Coordinates (LBS)",
+  "save": "Save Expense",
+  "startApp": "Start Recording",
+  "homeTab": "Home",
+  "reportTab": "Report & Profile",
+  "simulatedData": "Simulated API Data",
+  "detailExpense": "Expense Detail",
+  "languageSetting": "Language Settings"
+}

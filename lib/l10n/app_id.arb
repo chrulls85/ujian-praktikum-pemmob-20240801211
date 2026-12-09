@@ -1,0 +1,21 @@
+{
+  "@@locale": "id",
+  "appTitle": "Personal Expense Tracker",
+  "addExpense": "Tambah Pengeluaran",
+  "delete": "Hapus",
+  "totalExpense": "Total Pengeluaran",
+  "expenseName": "Nama Pengeluaran",
+  "amount": "Nominal",
+  "location": "Lokasi",
+  "darkMode": "Mode Gelap",
+  "enterExpenseName": "Masukkan nama pengeluaran",
+  "enterAmount": "Masukkan nominal (Rp)",
+  "getLocation": "Ambil Titik Lokasi (LBS)",
+  "save": "Simpan Pengeluaran",
+  "startApp": "Mulai Pencatatan",
+  "homeTab": "Beranda",
+  "reportTab": "Laporan & Profil",
+  "simulatedData": "Data Simulasi API",
+  "detailExpense": "Detail Pengeluaran",
+  "languageSetting": "Pengaturan Bahasa"
+}
