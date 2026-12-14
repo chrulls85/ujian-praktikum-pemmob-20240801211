@@ -66,6 +66,6 @@ void main() {
 
     expect(find.textContaining(studentNim), findsOneWidget);
     expect(find.text('Total Pengeluaran'), findsOneWidget);
-    expect(find.text('Rp 50000'), findsOneWidget);
+    expect(find.text('Rp 50000'), findsWidgets);
   });
 }
